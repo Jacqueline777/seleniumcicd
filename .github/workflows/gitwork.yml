@@ -2,7 +2,8 @@ name: Kiwami Navigation Tests
 on:
   push:
     branches:
-      - [main, master]
+      - main
+      - master
 
 jobs:
   test:
